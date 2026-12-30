@@ -1,6 +1,6 @@
 package day1;
 
-public class Program2Num {
+public class Program2_Num {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
